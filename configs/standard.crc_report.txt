@@ -1,0 +1,20 @@
+vmlinux.symvers: kernel_src/vmlinux.symvers  (16733 symbols)
+modules scanned: vendor_dlkm=498, system_dlkm=95
+unique imported symbols: 4698
+unique module-exported symbols: 5390
+
+=== CRC gate vs vmlinux.symvers ===
+symbols matched against vmlinux: 2879
+CRC mismatches vs vmlinux:       0
+missing from vmlinux:            0
+
+=== module-to-module symbol check ===
+symbols resolved by module exports: 1819
+CRC mismatches vs exporter module:  0
+exporter CRC conflicts:             403
+parse warnings:                     0
+
+--- exporter CRC conflicts (informational, alternative driver variants) ---
+403 symbols exported with differing CRCs by: vendor_dlkm:lib/modules/qca_cld3_kiwi_v2.ko, vendor_dlkm:lib/modules/qca_cld3_wcn7750.ko
+
+RESULT: PASS (0 missing, 0 CRC mismatch)

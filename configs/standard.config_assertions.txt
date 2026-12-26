@@ -1,0 +1,84 @@
+=== .config assertions [standard] ===
+config: work/kernel_src/.config
+kernelrelease: 6.6.144-4k-g01ee97578159
+
+[base]
+  PASS  CONFIG_ARM64_4K_PAGES expected=y actual=y
+  PASS  CONFIG_ARM64_16K_PAGES expected=n actual=n
+  PASS  CONFIG_ARM64_64K_PAGES expected=n actual=n
+  PASS  CONFIG_LTO_NONE expected=y actual=y
+  PASS  CONFIG_LTO_CLANG_THIN expected=n actual=n
+  PASS  CONFIG_LTO_CLANG_FULL expected=n actual=n
+  PASS  CONFIG_CFI_CLANG expected=y actual=y
+  PASS  CONFIG_MODVERSIONS expected=y actual=y
+  PASS  CONFIG_DEBUG_KERNEL expected=y actual=y
+  PASS  CONFIG_KVM expected=y actual=y
+  PASS  CONFIG_GUNYAH expected=y actual=y
+  PASS  CONFIG_GUNYAH_PLATFORM_HOOKS expected=y actual=y
+  PASS  CONFIG_GUNYAH_IRQFD expected=y actual=y
+  PASS  CONFIG_GUNYAH_IOEVENTFD expected=y actual=y
+  PASS  CONFIG_GUNYAH_DRIVERS expected=y actual=y
+  PASS  CONFIG_CFS_BANDWIDTH expected=n actual=n
+  PASS  CONFIG_CGROUP_PIDS expected=n actual=n
+  PASS  CONFIG_TRIM_UNUSED_KSYMS expected=n actual=n
+  PASS  CONFIG_CLANG_VERSION expected=220002 actual=220002
+
+[stock-kept]
+  PASS  CONFIG_NET_NS expected=y actual=y
+  PASS  CONFIG_OVERLAY_FS expected=y actual=y
+  PASS  CONFIG_BRIDGE expected=y actual=y
+  PASS  CONFIG_VETH expected=y actual=y
+  PASS  CONFIG_IP_NF_NAT expected=y actual=y
+  PASS  CONFIG_IP_NF_TARGET_MASQUERADE expected=y actual=y
+  PASS  CONFIG_WIREGUARD expected=y actual=y
+  PASS  CONFIG_TCP_CONG_BBR expected=y actual=y
+  PASS  CONFIG_NET_SCH_FQ expected=y actual=y
+  PASS  CONFIG_UNICODE expected=y actual=y
+
+[optimizations]
+  PASS  CONFIG_USER_NS expected=y actual=y
+  PASS  CONFIG_DEFAULT_BBR expected=y actual=y
+  PASS  CONFIG_DEFAULT_TCP_CONG expected="bbr" actual="bbr"
+  PASS  CONFIG_MQ_IOSCHED_ADIOS expected=y actual=y
+  PASS  CONFIG_MQ_IOSCHED_DEFAULT_ADIOS expected=y actual=y
+  PASS  CONFIG_BBG expected=y actual=y
+  PASS  CONFIG_BBG_BLOCK_BOOT expected=n actual=n
+  PASS  CONFIG_BBG_BLOCK_RECOVERY expected=n actual=n
+  PASS  CONFIG_LSM expected="landlock,lockdown,yama,loadpin,safesetid,selinux,smack,tomoyo,apparmor,bpf,baseband_guard" actual="landlock,lockdown,yama,loadpin,safesetid,selinux,smack,tomoyo,apparmor,bpf,baseband_guard"
+
+[ksu-susfs-kpm]
+  PASS  CONFIG_KSU expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_INLINE_HOOK expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_SUS_PATH expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_SUS_MOUNT expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_SUS_KSTAT expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_SPOOF_UNAME expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_ENABLE_LOG expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_HIDE_KSU_SUSFS_SYMBOLS expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_SPOOF_CMDLINE_OR_BOOTCONFIG expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_OPEN_REDIRECT expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_SUS_MAP expected=y actual=y
+  PASS  CONFIG_KSU_SUSFS_PRIORITY_UID_FILTER expected=y actual=y
+  PASS  CONFIG_KPM expected=y actual=y
+  PASS  CONFIG_KALLSYMS expected=y actual=y
+  PASS  CONFIG_KALLSYMS_ALL expected=y actual=y
+
+[docker-reverted]
+  PASS  CONFIG_SYSVIPC expected=n actual=n
+  PASS  CONFIG_POSIX_MQUEUE expected=n actual=n
+  PASS  CONFIG_PID_NS expected=n actual=n
+  PASS  CONFIG_IPC_NS expected=n actual=n(absent)
+  PASS  CONFIG_DEVTMPFS expected=n actual=n
+  PASS  CONFIG_MACVLAN expected=n actual=n
+  PASS  CONFIG_IP_SET expected=n actual=n
+  PASS  CONFIG_IP_SET_HASH_IP expected=n actual=n(absent)
+  PASS  CONFIG_IP_SET_HASH_NET expected=n actual=n(absent)
+  PASS  CONFIG_NETFILTER_XT_MATCH_ADDRTYPE expected=n actual=n
+  PASS  CONFIG_NETFILTER_XT_SET expected=n actual=n(absent)
+  PASS  CONFIG_IP6_NF_NAT expected=n actual=n
+  PASS  CONFIG_IP6_NF_TARGET_MASQUERADE expected=n actual=n(absent)
+  PASS  CONFIG_TMPFS_POSIX_ACL expected=n actual=n
+  PASS  CONFIG_TMPFS_XATTR expected=n actual=n
+
+RESULT: PASS (0 failures)

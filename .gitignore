@@ -1,0 +1,12 @@
+# Build artifacts / firmware / local tooling (not part of this repo)
+kernel_src/
+SukiSU-Nova*/
+out/
+out-*/
+*.img
+*.zip
+toolchains/
+vendor_dlkm/
+system_dlkm/
+__pycache__/
+*.pyc
